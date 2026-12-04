@@ -3,8 +3,8 @@
   "publisherVersion": 1,
   "source": {
     "repository": "ExNG51/Sukka-Surge",
-    "commit": "064d26adb4b17d25081c16bbfbf0b685e18fa3ad",
-    "tree": "4c9ab9b938be8e3c1db23e2eafdc1c08d9308349"
+    "commit": "5a71893c440cd65331df1e03879a0635d8f90251",
+    "tree": "31d5c7fe9915d2fc81275bc4d57da7aae8fe882d"
   },
   "upstream": "SukkaW/Surge",
   "rulePaths": [
@@ -45,14 +45,14 @@
     {
       "path": "Source/non_ip/reject-no-drop.conf",
       "mode": "100644",
-      "blob": "c7b589a4fb8b70998a947d32274655d3cc76f9b0",
-      "bytes": 1792
+      "blob": "3db19820b5fe0506b0eb694543f09acb1104e8a5",
+      "bytes": 2008
     },
     {
       "path": "Source/non_ip/reject.conf",
       "mode": "100644",
-      "blob": "43f569cccfe8fb9c147e399e11519454dbfbfd95",
-      "bytes": 16661
+      "blob": "42376ed2914b5f7b934f2b52a2eb4850f5cdd16a",
+      "bytes": 16611
     }
   ],
   "selection": "Original source blobs selected without modification."
