@@ -8,7 +8,7 @@
   },
   "compilerVersion": 1,
   "gateVersion": 1,
-  "sourceConfigDigest": "93f41a411c5deca5036b02c5f08cd0b1b9d9cbb2a2c5d0f4587ee20d3b75968a",
+  "sourceConfigDigest": "1da154bf841d6c973232fb9ed82406105a7c0b313cd17e736dafe0c3486501ac",
   "rulePaths": [
     "Source/non_ip/apple_cn.conf",
     "Source/non_ip/reject-drop.conf",
