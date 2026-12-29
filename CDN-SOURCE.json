@@ -1,12 +1,14 @@
 {
-  "schemaVersion": 1,
-  "publisherVersion": 1,
-  "source": {
-    "repository": "ExNG51/Sukka-Surge",
-    "commit": "10ccb71e18961208fdfd985a9e45ffdbe6f8535a",
-    "tree": "70da44772757e875ee1ac6dbbb9802db4451661d"
+  "schemaVersion": 2,
+  "upstream": {
+    "repository": "SukkaW/Surge",
+    "branch": "master",
+    "commit": "694b5277df975b15c502479241c5eaaf30f05860",
+    "tree": "b71279bcfdb039984b49f609ffc101cc3ba14875"
   },
-  "upstream": "SukkaW/Surge",
+  "compilerVersion": 1,
+  "gateVersion": 1,
+  "sourceConfigDigest": "93f41a411c5deca5036b02c5f08cd0b1b9d9cbb2a2c5d0f4587ee20d3b75968a",
   "rulePaths": [
     "Source/non_ip/apple_cn.conf",
     "Source/non_ip/reject-drop.conf",
@@ -22,38 +24,47 @@
       "path": "LICENSE",
       "mode": "100644",
       "blob": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
-      "bytes": 34523
+      "bytes": 34523,
+      "rawBlob": "0ad25db4bd1d86c452db3f9602ccdbe172438f52"
     },
     {
       "path": "README.md",
       "mode": "100644",
       "blob": "b48a72e6d9699d45f1c8116f0d98787fc94e1889",
-      "bytes": 33880
+      "bytes": 33880,
+      "rawBlob": "b48a72e6d9699d45f1c8116f0d98787fc94e1889"
     },
     {
       "path": "Source/non_ip/apple_cn.conf",
       "mode": "100644",
       "blob": "b3c366ce5986b34b45b627280491d8c4c0d1ad7e",
-      "bytes": 468
+      "bytes": 468,
+      "rawBlob": "b3c366ce5986b34b45b627280491d8c4c0d1ad7e",
+      "ruleCount": 9
     },
     {
       "path": "Source/non_ip/reject-drop.conf",
       "mode": "100644",
       "blob": "1a0160848f0fcf5406fb1949b81c6341f9ac877b",
-      "bytes": 1864
+      "bytes": 1864,
+      "rawBlob": "1a0160848f0fcf5406fb1949b81c6341f9ac877b",
+      "ruleCount": 31
     },
     {
       "path": "Source/non_ip/reject-no-drop.conf",
       "mode": "100644",
-      "blob": "3db19820b5fe0506b0eb694543f09acb1104e8a5",
-      "bytes": 2008
+      "blob": "644856d8e8538dee526150b6d50d0f61e95d7174",
+      "bytes": 1942,
+      "rawBlob": "3db19820b5fe0506b0eb694543f09acb1104e8a5",
+      "ruleCount": 51
     },
     {
       "path": "Source/non_ip/reject.conf",
       "mode": "100644",
-      "blob": "5231ac56bab1985043b7a5663161d61186260471",
-      "bytes": 16798
+      "blob": "39b0cdc757b66c1a68b9f535762c1c875e8a4c2a",
+      "bytes": 16708,
+      "rawBlob": "5231ac56bab1985043b7a5663161d61186260471",
+      "ruleCount": 372
     }
-  ],
-  "selection": "Original source blobs selected without modification."
+  ]
 }
